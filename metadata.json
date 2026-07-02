@@ -1,0 +1,6 @@
+{
+  "name": "Bhaiya's Birthday Surprise",
+  "description": "A beautiful, premium, and interactive birthday surprise website for Bhaiya filled with animations, challenges, memory gallery, custom gifts, and fireworks.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
